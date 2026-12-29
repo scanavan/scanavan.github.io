@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="Multimodal analysis of cultural differences in affective behavior and context recognition." name="description"/>
+  <title>
+   Culture and Affect | Shaun Canavan
+  </title>
+  <link href="project-styles.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="top">
+   <div class="wrap">
+    <a class="logo" href="index.html">
+     Shaun
+     <b>
+      .
+     </b>
+     Canavan
+    </a>
+    <nav aria-label="Main navigation">
+     <a href="index.html">
+      Home
+     </a>
+     <a aria-current="page" href="research.html">
+      Research
+     </a>
+     <a href="datasets.html">
+      Datasets
+     </a>
+     <a href="students.html">
+      Students
+     </a>
+     <a href="publications.html">
+      Publications
+     </a>
+     <a href="teaching.html">
+      Teaching
+     </a>
+     <a href="contact.html">
+      Contact
+     </a>
+    </nav>
+   </div>
+  </header>
+  <main>
+   <div class="hero">
+    <div class="wrap">
+     <div class="eyebrow">
+      Research project &middot; University of South Florida
+     </div>
+     <h1>
+      Culture and Affect
+     </h1>
+     <p class="lead">
+      Multimodal analysis of cultural differences in affective behavior and context recognition.
+     </p>
+     <a href="research.html">
+      &larr; All research projects
+     </a>
+    </div>
+   </div>
+   <section class="section">
+    <div class="wrap">
+     <div class="eyebrow">
+      Project overview
+     </div>
+     <h2>
+      How culture shapes observed affective behavior
+     </h2>
+     <div class="prose">
+      <p>
+       Models of affect can behave differently across cultural contexts. This research examines how facial movement, facial action units, head pose, and annotated valence and arousal vary across six cultural groups in the SEWA dataset: British, Chinese, German, Greek, Hungarian, and Serbian.
+      </p>
+      <p>
+       The project also tests whether culture-specific modeling improves video context classification and whether action-unit-guided temporal sampling selects more informative frames than uniform sampling.
+      </p>
+     </div>
+    </div>
+   </section>
+   <section class="section soft">
+    <div class="wrap">
+     <h2>
+      Key findings
+     </h2>
+     <div class="grid">
+      <div class="card">
+       <div class="metric">
+        6
+       </div>
+       <div class="metric-label">
+        Cultural groups compared in the SEWA dataset
+       </div>
+      </div>
+      <div class="card">
+       <div class="metric">
+        50.7%
+       </div>
+       <div class="metric-label">
+        Average accuracy for culture-specific subject-independent classification with adaptive sampling
+       </div>
+      </div>
+      <div class="card">
+       <div class="metric">
+        45.6%
+       </div>
+       <div class="metric-label">
+        Average accuracy when testing on an unseen culture with adaptive sampling
+       </div>
+      </div>
+      <div class="card">
+       <div class="metric">
+        48.1%
+       </div>
+       <div class="metric-label">
+        Average accuracy for subject-independent classification across cultures with adaptive sampling
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="section">
+    <div class="wrap">
+     <h2>
+      Method
+     </h2>
+     <div class="prose">
+      <ul>
+       <li>
+        <strong>
+         Behavioral analysis:
+        </strong>
+        Facial landmarks, action-unit intensities, head-pose movements, and valence/arousal annotations.
+       </li>
+       <li>
+        <strong>
+         Video model:
+        </strong>
+        ViViT video transformer trained to classify interaction context.
+       </li>
+       <li>
+        <strong>
+         Frame selection:
+        </strong>
+        Adaptive temporal sampling based on facial action-unit magnitude.
+       </li>
+       <li>
+        <strong>
+         Evaluation:
+        </strong>
+        Culture-independent, subject-independent within culture, and subject-independent across cultures.
+       </li>
+      </ul>
+      <p>
+       Results show meaningful variation across cultures and better average performance when training and evaluation remain within a culture. Adaptive sampling generally improves classification relative to uniform sampling.
+      </p>
+      <div class="note">
+       <strong>
+        Limitations:
+       </strong>
+       The study uses one dataset and classifies context, not emotion directly. Observed group-level patterns should not be used to stereotype individuals.
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="section soft">
+    <div class="wrap">
+     <h2>
+      Publication
+     </h2>
+     <p>
+      <strong>
+       Multimodal Behavior Analysis and Impact of Culture on Affect
+      </strong>
+      <br/>
+      Tara Nourivandi, Saandeep Aathreya, and Shaun Canavan
+      <br/>
+      <em>
+       2024 International Conference on Affective Computing and Intelligent Interaction (ACII)
+      </em>
+     </p>
+     <p>
+      <a class="btn" href="https://doi.org/10.1109/ACII63134.2024.00009">
+       View publication &nearrow;
+      </a>
+     </p>
+    </div>
+   </section>
+  </main>
+  <footer class="footer">
+   <div class="wrap">
+    <h2>
+     Let's connect.
+    </h2>
+    <p>
+     Shaun Canavan &middot; University of South Florida &middot; Tampa, Florida
+    </p>
+    <div class="links">
+     <a href="mailto:scanavan@usf.edu">
+      Email
+     </a>
+     <a href="https://github.com/scanavan">
+      GitHub
+     </a>
+     <a href="https://scholar.google.com/citations?user=EOVak7EAAAAJ&amp;hl=en&amp;oi=ao">
+      Google Scholar
+     </a>
+    </div>
+   </div>
+  </footer>
+ </body>
+</html>
+

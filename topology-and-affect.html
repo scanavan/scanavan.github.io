@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="TopoAffect combines persistent homology and deep learning for facial expression recognition." name="description"/>
+  <title>
+   Topology and Affect | Shaun Canavan
+  </title>
+  <link href="project-styles.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="top">
+   <div class="wrap">
+    <a class="logo" href="index.html">
+     Shaun
+     <b>
+      .
+     </b>
+     Canavan
+    </a>
+    <nav aria-label="Main navigation">
+     <a href="index.html">
+      Home
+     </a>
+     <a aria-current="page" href="research.html">
+      Research
+     </a>
+     <a href="datasets.html">
+      Datasets
+     </a>
+     <a href="students.html">
+      Students
+     </a>
+     <a href="publications.html">
+      Publications
+     </a>
+     <a href="teaching.html">
+      Teaching
+     </a>
+     <a href="contact.html">
+      Contact
+     </a>
+    </nav>
+   </div>
+  </header>
+  <main>
+   <div class="hero">
+    <div class="wrap">
+     <div class="eyebrow">
+      Research project &middot; University of South Florida
+     </div>
+     <h1>
+      Topology and Affect
+     </h1>
+     <p class="lead">
+      TopoAffect combines persistent homology and deep learning for facial expression recognition.
+     </p>
+     <a href="research.html">
+      &larr; All research projects
+     </a>
+    </div>
+   </div>
+   <section class="section">
+    <div class="wrap">
+     <div class="eyebrow">
+      Project overview
+     </div>
+     <h2>
+      What does topology add to facial expression recognition?
+     </h2>
+     <div class="prose">
+      <p>
+       TopoAffect investigates whether global facial geometry can complement appearance features learned by convolutional neural networks. The method extracts persistent-homology features from 3D facial landmarks and represents them as Betti curves, then fuses these with image features for expression recognition.
+      </p>
+      <p>
+       Experiments compare a CNN-only baseline with the fused model on posed expressions (BU4DFE) and spontaneous behavior (BP4D), varying the frame-selection strategy, model capacity, and number of frames.
+      </p>
+     </div>
+    </div>
+   </section>
+   <section class="section soft">
+    <div class="wrap">
+     <h2>
+      Selected results
+     </h2>
+     <div class="grid">
+      <div class="card">
+       <div class="metric">
+        2.4&ndash;6.3
+       </div>
+       <div class="metric-label">
+        Percentage-point improvement over CNN baselines in six-expression BU4DFE classification at one selected frame
+       </div>
+      </div>
+      <div class="card">
+       <div class="metric">
+        3 vs. 175
+       </div>
+       <div class="metric-label">
+        Failed training runs: TopoAffect vs. CNN across 800 runs in the reported posed-expression comparisons
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="section">
+    <div class="wrap">
+     <h2>
+      Method and contributions
+     </h2>
+     <div class="prose">
+      <ul>
+       <li>
+        <strong>
+         Topology:
+        </strong>
+        Persistent homology of 3D facial landmarks, summarized by H0 and H1 Betti curves.
+       </li>
+       <li>
+        <strong>
+         Architecture:
+        </strong>
+        Two branches: an image CNN and a one-dimensional CNN for Betti vectors, followed by feature fusion.
+       </li>
+       <li>
+        <strong>
+         Frame selection:
+        </strong>
+        Frames ranked by facial action-unit intensity, with alternative selection strategies studied.
+       </li>
+       <li>
+        <strong>
+         Interpretability:
+        </strong>
+        Topological loops related to mouth and eye movement, alongside Grad-CAM comparisons.
+       </li>
+       <li>
+        <strong>
+         Evaluation:
+        </strong>
+        Repeated subject-independent cross-validation on BU4DFE and BP4D.
+       </li>
+      </ul>
+      <p>
+       Across the evaluated settings, topology generally improved performance and training stability, particularly when appearance-only models were relatively weak. The benefits were smaller for stronger image backbones.
+      </p>
+      <div class="note">
+       <strong>
+        Manuscript status:
+       </strong>
+       Manuscript is currently under review with IEEE Transactions on Affective Computing.
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="section soft">
+    <div class="wrap">
+     <h2>
+      Manuscript
+     </h2>
+     <p>
+      <strong>
+       TopoAffect: What Does Topology Add to Deep Facial Expression Recognition?
+      </strong>
+      <br/>
+      Anis Elebiary, Jose Cruz Mendez, Hamza Elhamdadi, Paul Rosen, and Shaun Canavan
+     </p>
+    </div>
+   </section>
+  </main>
+  <footer class="footer">
+   <div class="wrap">
+    <h2>
+     Let's connect.
+    </h2>
+    <p>
+     Shaun Canavan &middot; University of South Florida &middot; Tampa, Florida
+    </p>
+    <div class="links">
+     <a href="mailto:scanavan@usf.edu">
+      Email
+     </a>
+     <a href="https://github.com/scanavan">
+      GitHub
+     </a>
+     <a href="https://scholar.google.com/citations?user=EOVak7EAAAAJ&amp;hl=en&amp;oi=ao">
+      Google Scholar
+     </a>
+    </div>
+   </div>
+  </footer>
+ </body>
+</html>
+

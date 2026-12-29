@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="Context-aware facial analysis for screening autism risk in young children." name="description"/>
+  <title>
+   PTSD Classification | Shaun Canavan
+  </title>
+  <link href="project-styles.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="top">
+   <div class="wrap">
+    <a class="logo" href="index.html">
+     Shaun
+     <b>
+      .
+     </b>
+     Canavan
+    </a>
+    <nav aria-label="Main navigation">
+     <a href="index.html">
+      Home
+     </a>
+     <a aria-current="page" href="research.html">
+      Research
+     </a>
+     <a href="datasets.html">
+      Datasets
+     </a>
+     <a href="students.html">
+      Students
+     </a>
+     <a href="publications.html">
+      Publications
+     </a>
+     <a href="teaching.html">
+      Teaching
+     </a>
+     <a href="contact.html">
+      Contact
+     </a>
+    </nav>
+   </div>
+  </header>
+  <main>
+   <div class="hero">
+    <div class="wrap">
+     <div class="eyebrow">
+      Research project &middot; University of South Florida
+     </div>
+     <h1>
+      PTSD Classification
+     </h1>
+     <p class="lead">
+      Privacy-conscious, context-based analysis of facial behavior in children with and without PTSD.
+     </p>
+     <a href="research.html">
+      &larr; All research projects
+     </a>
+    </div>
+   </div>
+   <section class="section">
+    <div class="wrap">
+     <div class="eyebrow">
+      Project overview
+     </div>
+     <h2>
+      Context matters in childhood PTSD assessment
+     </h2>
+     <div class="prose">
+      <p>
+       Childhood post-traumatic stress disorder (PTSD) is assessed through clinical interviews and reports from children and caregivers. This project introduces a multimodal, context-based dataset to investigate whether facial behavior can provide complementary, privacy-conscious information for studying PTSD.
+      </p>
+      <p>
+       The study records children during different interactions and activities, then extracts de-identified facial features rather than releasing identifiable video. A baseline machine-learning approach evaluates facial action units (AUs) across seven contexts to classify videos of children with and without PTSD.
+      </p>
+     </div>
+    </div>
+   </section>
+   <section class="section soft">
+    <div class="wrap">
+     <h2>
+      At a glance
+     </h2>
+     <div class="grid">
+      <div class="card">
+       <div class="metric">
+        18
+       </div>
+       <div class="metric-label">
+        Children aged 7&ndash;17 in the dataset, including six classified with PTSD
+       </div>
+      </div>
+      <div class="card">
+       <div class="metric">
+        7
+       </div>
+       <div class="metric-label">
+        Distinct behavioral and interview contexts
+       </div>
+      </div>
+      <div class="card">
+       <div class="metric">
+        91.02%
+       </div>
+       <div class="metric-label">
+        Mean accuracy across leave-one-context-out evaluations using Fourier + MLP encoding
+       </div>
+      </div>
+      <div class="card">
+       <div class="metric">
+        94.1%
+       </div>
+       <div class="metric-label">
+        Accuracy for baseline, clinician UCLA, and clinician bothersome contexts in that evaluation
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="section">
+    <div class="wrap">
+     <h2>
+      Dataset and method
+     </h2>
+     <div class="prose">
+      <p>
+       <strong>
+        Seven contexts:
+       </strong>
+       baseline, funny video, television/fun discussion, parent&ndash;child happy-time discussion, clinician-administered UCLA PTSD Reaction Index, parent&ndash;child discussion of a bothersome event, and clinician-led trauma/upset interview.
+      </p>
+      <ul>
+       <li>
+        <strong>
+         De-identified features:
+        </strong>
+        17 facial action-unit intensities, 68 facial landmarks, head pose, and eye gaze. Raw video is not publicly released due to privacy and research-protocol constraints.
+       </li>
+       <li>
+        <strong>
+         Baseline model:
+        </strong>
+        AU sequences are temporally resampled, transformed with learnable Fourier features and an MLP, and classified using a lightweight transformer encoder.
+       </li>
+       <li>
+        <strong>
+         Validation:
+        </strong>
+        Leave-one-context-out experiments investigate generalization to a held-out context; leave-one-subject-out evaluations examine generalization to unseen children.
+       </li>
+      </ul>
+      <p>
+       The paper reports that clinician-focused contexts can be especially informative and that removing the clinician bothersome context from training substantially reduces accuracy in several other contexts.
+      </p>
+      <div class="note">
+       <strong>
+        Important limitations:
+       </strong>
+       The sample is small and imbalanced, with only six PTSD-positive children. Performance varies by evaluation protocol, and subject-independent results are weaker than the headline leave-one-context-out result. This work is intended to support research and clinicians, not replace clinical diagnosis. Dataset availability is stated as on request.
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="section soft">
+    <div class="wrap">
+     <h2>
+      Publication
+     </h2>
+     <p>
+      <strong>
+       Multimodal, context-based dataset of children with Post Traumatic Stress Disorder
+      </strong>
+      <br/>
+      Saandeep Aathreya, Tara Nourivandi, Alison Salloum, Leigh J. Ruth, Eric A. Storch, and Shaun Canavan
+      <br/>
+      <em>
+       Pattern Recognition Letters
+      </em>
+      , volume 196, pages 228&ndash;235 (2025).
+     </p>
+     <p>
+      <a class="btn" href="https://doi.org/10.1016/j.patrec.2025.05.003">
+       View publication &nearrow;
+      </a>
+     </p>
+    </div>
+   </section>
+  </main>
+  <footer class="footer">
+   <div class="wrap">
+    <h2>
+     Let's connect.
+    </h2>
+    <p>
+     Shaun Canavan &middot; University of South Florida &middot; Tampa, Florida
+    </p>
+    <div class="links">
+     <a href="mailto:scanavan@usf.edu">
+      Email
+     </a>
+     <a href="https://github.com/scanavan">
+      GitHub
+     </a>
+     <a href="https://scholar.google.com/citations?user=EOVak7EAAAAJ&amp;hl=en&amp;oi=ao">
+      Google Scholar
+     </a>
+    </div>
+   </div>
+  </footer>
+ </body>
+</html>
+
