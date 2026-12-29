@@ -66,12 +66,14 @@ nav a:hover,nav a[aria-current] {
 
 .hero-profile {
   display:flex;
-  align-items:center;
+  align-items:stretch;
   gap:16px}
 
 .hero-photo {
-  width:64px;
-  height:64px;
+  width:168px;
+  height:168px;
+  flex:0 0 168px;
+  align-self:stretch;
   border-radius:50%;
   object-fit:cover;
   border:3px solid white;
@@ -208,12 +210,13 @@ h3 {
   gap:9px}
 
 .hero-profile {
-  align-items:flex-start;
+  align-items:stretch;
   gap:18px}
 
 .hero-photo {
-  width:56px;
-  height:56px}
+  width:128px;
+  height:128px;
+  flex-basis:128px}
 
 nav {
   gap:12px}
